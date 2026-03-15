@@ -1,2 +1,2 @@
 # delta-demo
-Demo for learning
+Demo for learning.
